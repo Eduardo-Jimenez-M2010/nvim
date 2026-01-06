@@ -42,7 +42,6 @@ vim.opt.writebackup = false
 --         end
 --     end
 -- })
-
 local function my_on_attach(bufnr)
   local api = require "nvim-tree.api"
 
@@ -62,7 +61,7 @@ local function my_on_attach(bufnr)
 end
 -- pass to setup along with your other options
 require("nvim-tree").setup {
-  on_attach = my_on_attach,
+  on_attach = my_on_attach
 }
 
 -- Telescope
@@ -99,7 +98,7 @@ require("dressing").setup({
     trim_prompt = true,
 
     -- Can be 'left', 'right', or 'center'
-    title_pos = "left",
+    title_pos = "center",
 
     -- When true, input will start in insert mode.
     start_in_insert = true,
@@ -280,6 +279,11 @@ local function cmp_config()
             { name = "luasnip" }, -- snippets
             { name = "buffer" },  -- text within current buffer
             { name = "path" },    -- file system paths
+        },
+        window = {
+            -- work wrong
+            -- completion = cmp.config.window.bordered(),
+            -- documentation = cmp.config.window.bordered(),
         }
     }
 end
