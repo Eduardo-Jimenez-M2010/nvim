@@ -78,6 +78,10 @@ vim.lsp.config('*', {
     on_attach    = on_attach
 })
 
+vim.lsp.config('phpactor', {
+    filetypes = { "php", "blade" }
+})
+
 vim.lsp.enable('lua_ls')   -- Lua
 vim.lsp.enable('html')     -- HTML
 vim.lsp.enable('biome')    -- Javascrit/Typescript
