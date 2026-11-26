@@ -12,10 +12,10 @@ vim.keymap.set('n', '<Leader>e', ':e ~/.config/nvim<CR>')
 vim.keymap.set('n', '<F5>', ':source ~/.config/nvim/init.lua<CR>')
 
 -- Scroll configuration
-vim.keymap.set({'n', 'v'}, '<C-k>', '2<C-y>') -- Up
-vim.keymap.set({'n', 'v'}, '<C-j>', '2<C-e>') -- Down
-vim.keymap.set({'n', 'v'}, '<C-h>', '2zh'   ) -- Rigth
-vim.keymap.set({'n', 'v'}, '<C-l>', '2zl'   ) -- Left
+vim.keymap.set({'n', 'v'}, '<C-k>'  , '2<C-y>'  , { noremap = true }) -- Up
+vim.keymap.set({'n', 'v'}, '<C-j>'  , '2<C-e>'  , { noremap = true }) -- Down
+vim.keymap.set({'n', 'v'}, '<C-h>'  , '2zh'     , { noremap = true }) -- Rigth
+vim.keymap.set({'n', 'v'}, '<C-l>'  , '2zl'     , { noremap = true }) -- Left
 vim.keymap.set({'n', 'v'}, '<C-S-l>', ':noh<CR>', { noremap = true })
 
 -- Tabs configurations
